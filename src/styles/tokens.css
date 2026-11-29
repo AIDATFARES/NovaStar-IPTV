@@ -1,0 +1,60 @@
+/* NovaStar IPTV design tokens: a graphite night canvas, a lime → emerald "nova" gradient, crisp 6px corners */
+:root {
+  --bg: #0b0c0f;
+  --bg-2: #101216;
+  --bg-3: #16191e;
+  --panel: #13161b;
+  --panel-2: #181c22;
+  --well: #0f1115;
+  --surface: #13161b;
+  --surface-2: #1c2027;
+  --border: rgba(214, 232, 200, 0.1);
+  --border-strong: rgba(214, 232, 200, 0.2);
+
+  --text: #eef2ea;
+  --text-2: #c2cabd;
+  --muted: #9aa395;
+  --link: #c4f566;
+
+  --c1: #b8f53b;        /* nova lime */
+  --c1-deep: #8fd11a;
+  --c2: #22c58b;        /* emerald */
+  --c2-ink: #4fe0a8;    /* emerald for small text on dark */
+  --c3: #b8f53b;
+  --c3-soft: rgba(184, 245, 59, 0.12);
+  --ink: #0a1003;       /* text on lime */
+  --night: #07080a;
+  --night-2: #101216;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #5ef09a;
+  --danger: #ff6b5e;
+  --warn: #f5c451;
+
+  --grad: linear-gradient(110deg, #d2fb6e 0%, #b8f53b 40%, #22c58b 100%);
+  --grad-text: linear-gradient(95deg, #d9ff8a 0%, #b8f53b 45%, #22c58b 100%);
+  --grad-line: linear-gradient(90deg, #b8f53b, #22c58b);
+  --shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.8);
+  --glow: 0 12px 30px -12px rgba(184, 245, 59, 0.45);
+  --lift: 0 28px 50px -26px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(184, 245, 59, 0.22);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 5px;
+  --r: 6px;
+  --r-lg: 8px;
+  --r-pill: 999px;
+
+  --container: 1200px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur: 0.6s;
+  --dur-fast: 0.2s;
+
+  color-scheme: dark;
+}

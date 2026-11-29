@@ -1,0 +1,118 @@
+/**
+ * Supported devices.
+ * NovaStar IPTV plays inside player apps: a device is listed as supported when a
+ * suitable player exists for it. `supported: false` hides it across the site.
+ */
+export const devices = [
+  {
+    slug: 'firestick',
+    name: 'Amazon Fire TV & Firestick',
+    short: 'Firestick',
+    seoName: 'Firestick & Fire TV',
+    group: 'tv',
+    icon: 'stick',
+    store: 'Amazon Appstore',
+    summary: 'Push the stick into a spare HDMI port, add a player from the Amazon Appstore and enter your [Xtream or M3U login](/support/getting-started/#what-you-receive). A low-cost way to give an older TV smart features.',
+    supported: true,
+  },
+  {
+    slug: 'android-tv',
+    name: 'Android TV & Google TV',
+    short: 'Android TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Google Play Store',
+    summary: 'Sony, TCL, Hisense and Philips sets, Chromecast with Google TV and NVIDIA Shield all take players from Google Play, the same store used by [Android phones](/installation/android/).',
+    supported: true,
+  },
+  {
+    slug: 'samsung-tv',
+    name: 'Samsung Smart TV',
+    short: 'Samsung TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Samsung Apps (Smart Hub)',
+    summary: 'Most Tizen models need no extra hardware: choose a player in Samsung Apps and sign in. [LG TVs](/installation/lg-tv/) follow almost the same path.',
+    supported: true,
+  },
+  {
+    slug: 'lg-tv',
+    name: 'LG Smart TV',
+    short: 'LG TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'LG Content Store',
+    summary: 'webOS televisions pull a player from the LG Content Store and stream NovaStar IPTV without a separate box, very much like [Samsung TVs](/installation/samsung-tv/).',
+    supported: true,
+  },
+  {
+    slug: 'apple-tv',
+    name: 'Apple TV',
+    short: 'Apple TV',
+    group: 'tv',
+    icon: 'box',
+    store: 'App Store',
+    summary: 'Polished tvOS players and the Siri Remote give a clean living-room setup, and many of the same apps also run on [iPhone and iPad](/installation/iphone/).',
+    supported: true,
+  },
+  {
+    slug: 'mag',
+    name: 'MAG set-top boxes',
+    short: 'MAG box',
+    seoName: 'MAG Box',
+    group: 'tv',
+    icon: 'box',
+    store: null,
+    summary: 'Nothing to download: send us the MAC address from the label under the box, then enter the portal URL in its settings. The [login types article](/support/getting-started/#what-you-receive) covers portals.',
+    supported: true,
+  },
+  {
+    slug: 'iphone',
+    name: 'iPhone & iPad',
+    short: 'iPhone & iPad',
+    group: 'mobile',
+    icon: 'phone',
+    store: 'App Store',
+    summary: 'Carry live TV around on iOS and iPadOS, then throw it to the big screen with [Apple TV](/installation/apple-tv/) or AirPlay when you get home.',
+    supported: true,
+  },
+  {
+    slug: 'android',
+    name: 'Android phones & tablets',
+    short: 'Android mobile',
+    seoName: 'Android Phone & Tablet',
+    group: 'mobile',
+    icon: 'tablet',
+    store: 'Google Play Store',
+    summary: 'Galaxy, Pixel, Xiaomi and other Android handsets use the same players as [Android TV](/installation/android-tv/), so a single login serves both.',
+    supported: true,
+  },
+  {
+    slug: 'windows',
+    name: 'Windows PC',
+    short: 'Windows',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Microsoft Store',
+    summary: 'Watch at your desk with a player from the Microsoft Store, or open your [M3U playlist](/support/getting-started/#what-you-receive) in a program such as VLC.',
+    supported: true,
+  },
+  {
+    slug: 'mac',
+    name: 'Mac',
+    short: 'Mac',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Mac App Store',
+    summary: 'On a MacBook or iMac, choose a native player from the Mac App Store or use VLC, in much the same way as on [Windows](/installation/windows/).',
+    supported: true,
+  },
+];
+
+export const deviceGroups = [
+  { id: 'tv', label: 'TVs, sticks and set-top boxes' },
+  { id: 'mobile', label: 'Phones and tablets' },
+  { id: 'computer', label: 'Computers' },
+];
+
+export const supportedDevices = () => devices.filter((d) => d.supported);
